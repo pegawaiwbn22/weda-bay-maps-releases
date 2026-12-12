@@ -1,0 +1,11 @@
+{
+  "version": "0.4.0",
+  "versionCode": 4,
+  "apk": "https://github.com/pegawaiwbn22/weda-bay-maps-releases/releases/download/v0.4.0/WedaBayMaps-v0.4.0.apk",
+  "size": 136810433,
+  "date": "2026-12-12",
+  "notes": {
+    "id": "Versi 0.4.0: koordinat GPS selalu tampil di toolbar (tombol Lokasi), pilihan bahasa Indonesia/Inggris, ekspor Shapefile (.shp) untuk ArcGIS/QGIS, foto kamera otomatis tersimpan di galeri HP dalam album sesuai nama penanda, dan pembaruan berikutnya bisa langsung dari dalam aplikasi.",
+    "en": "Version 0.4.0: GPS coordinates always shown in the toolbar (Location button), Indonesian/English language option, Shapefile (.shp) export for ArcGIS/QGIS, camera photos saved to the phone gallery in an album named after the marker, and future updates can be installed from inside the app."
+  }
+}
